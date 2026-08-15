@@ -1,0 +1,1292 @@
+[
+  {
+    "step": "get_forecast",
+    "store_id": 1,
+    "date": "2015-06-01",
+    "forecast": 5575.2890625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:51.359016"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 1,
+    "decision": "ORDER 800 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:19:55.516938"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 1,
+    "decision": "ORDER 800 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:19:55.519576"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 16,
+    "date": "2015-08-15",
+    "forecast": 5464.158203125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:55.552074"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 15,
+    "date": "2015-08-15",
+    "forecast": 5464.158203125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:55.583578"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 15,
+    "decision": "ORDER 950 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:19:56.495872"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 15,
+    "decision": "ORDER 950 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:19:56.498469"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 2,
+    "date": "2015-09-07",
+    "forecast": 5068.24072265625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:56.532701"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 12,
+    "date": "2015-07-04",
+    "forecast": 5490.74169921875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:56.561606"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 6,
+    "date": "2015-08-15",
+    "forecast": 5855.3095703125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:56.584452"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 18,
+    "date": "2015-06-01",
+    "forecast": 4663.6875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:56.608328"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 18,
+    "decision": "ORDER 450 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:19:56.610701"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 10,
+    "date": "2015-03-17",
+    "forecast": 5039.04248046875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:56.636112"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 10,
+    "decision": "ORDER 400 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:19:56.638381"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 14,
+    "date": "2015-02-14",
+    "forecast": 5562.85205078125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:56.676052"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 8,
+    "date": "2015-07-04",
+    "forecast": 5745.88916015625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:56.701082"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 8,
+    "decision": "ORDER 850 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:19:58.160900"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 8,
+    "decision": "ORDER 850 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:19:58.163848"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 3,
+    "date": "2015-11-27",
+    "forecast": 5063.06103515625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:58.195690"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 16,
+    "date": "2015-06-01",
+    "forecast": 4663.6875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:58.225535"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 10,
+    "date": "2015-07-04",
+    "forecast": 5490.74169921875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:58.252500"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 6,
+    "date": "2015-06-01",
+    "forecast": 4473.70654296875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:58.275483"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 16,
+    "date": "2015-01-01",
+    "forecast": 5396.86572265625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:58.302664"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 10,
+    "date": "2015-08-15",
+    "forecast": 5464.158203125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:58.326086"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 10,
+    "decision": "ORDER 750 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:19:58.936774"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 10,
+    "decision": "ORDER 750 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:19:58.938180"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 13,
+    "date": "2015-06-01",
+    "forecast": 4663.6875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:58.969996"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 13,
+    "decision": "ORDER 900 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:19:59.383580"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 13,
+    "decision": "ORDER 900 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:19:59.385978"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 8,
+    "date": "2015-06-01",
+    "forecast": 4856.9365234375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:59.420254"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 9,
+    "date": "2015-08-15",
+    "forecast": 5464.158203125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:59.449166"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 13,
+    "date": "2015-12-25",
+    "forecast": 5953.24365234375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:59.474367"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 19,
+    "date": "2015-09-07",
+    "forecast": 4896.18896484375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:59.499893"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 19,
+    "decision": "ORDER 950 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:19:59.813877"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 19,
+    "decision": "ORDER 950 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:19:59.817260"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 2,
+    "date": "2015-12-25",
+    "forecast": 5075.13037109375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:59.846804"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 7,
+    "date": "2015-07-04",
+    "forecast": 5530.8984375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:19:59.951879"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 19,
+    "date": "2015-08-15",
+    "forecast": 5464.158203125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:00.041233"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 13,
+    "date": "2015-06-01",
+    "forecast": 4663.6875,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:00.048336"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 10,
+    "date": "2015-11-27",
+    "forecast": 5285.521484375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:00.131826"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 10,
+    "decision": "ORDER 750 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:00.155445"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 10,
+    "decision": "ORDER 750 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:00.157465"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 6,
+    "date": "2015-02-14",
+    "forecast": 5819.76025390625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:00.183589"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 16,
+    "date": "2015-12-25",
+    "forecast": 5953.24365234375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:00.221022"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 3,
+    "date": "2015-01-01",
+    "forecast": 5538.0791015625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:00.278113"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 3,
+    "decision": "ORDER 1500 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:01.100718"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 3,
+    "decision": "ORDER 1500 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:01.102044"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 9,
+    "date": "2015-02-14",
+    "forecast": 5562.85205078125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:01.142295"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 5,
+    "date": "2015-07-04",
+    "forecast": 5847.7109375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:01.180250"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 16,
+    "date": "2015-03-17",
+    "forecast": 5039.04248046875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:01.239144"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 8,
+    "date": "2015-06-01",
+    "forecast": 4856.9365234375,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:01.242307"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 19,
+    "date": "2015-10-31",
+    "forecast": 5426.013671875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:01.296885"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 19,
+    "decision": "ORDER 1150 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:01.822886"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 19,
+    "decision": "ORDER 1150 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:01.826344"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 1,
+    "date": "2015-06-01",
+    "forecast": 5575.2890625,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:01.830630"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 1,
+    "decision": "ORDER 1150 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:02.872626"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 1,
+    "decision": "ORDER 1150 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:02.876679"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 8,
+    "date": "2015-06-01",
+    "forecast": 4856.9365234375,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:02.882006"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 8,
+    "decision": "ORDER 500 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:02.886453"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 8,
+    "date": "2015-08-15",
+    "forecast": 5719.3056640625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:02.923410"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 18,
+    "date": "2015-10-31",
+    "forecast": 5426.013671875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:02.954529"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 9,
+    "date": "2015-09-07",
+    "forecast": 4896.18896484375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:02.990345"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 6,
+    "date": "2015-12-25",
+    "forecast": 5957.27978515625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:03.016608"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 13,
+    "date": "2015-02-14",
+    "forecast": 5562.85205078125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:03.042464"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 13,
+    "decision": "ORDER 900 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:03.686779"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 13,
+    "decision": "ORDER 900 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:03.691100"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 12,
+    "date": "2015-11-27",
+    "forecast": 5285.521484375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:03.724834"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 18,
+    "date": "2015-09-07",
+    "forecast": 4896.18896484375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:03.752387"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 18,
+    "decision": "ORDER 550 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:04.358727"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 18,
+    "decision": "ORDER 550 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:04.362758"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 6,
+    "date": "2015-07-04",
+    "forecast": 5813.44287109375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:04.391036"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 15,
+    "date": "2015-01-01",
+    "forecast": 5396.86572265625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:04.418084"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 15,
+    "date": "2015-12-25",
+    "forecast": 5953.24365234375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:04.442579"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 2,
+    "date": "2015-02-14",
+    "forecast": 5766.6337890625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:04.475465"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 14,
+    "date": "2015-02-14",
+    "forecast": 5562.85205078125,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:04.479913"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 14,
+    "decision": "ORDER 550 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:05.029376"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 14,
+    "decision": "ORDER 550 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:05.033286"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 9,
+    "date": "2015-03-17",
+    "forecast": 5039.04248046875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:05.063348"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 12,
+    "date": "2015-02-14",
+    "forecast": 5562.85205078125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:05.089131"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 2,
+    "date": "2015-12-25",
+    "forecast": 5075.13037109375,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:05.094426"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 2,
+    "decision": "ORDER 600 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:05.642275"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 2,
+    "decision": "ORDER 600 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:05.646695"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 6,
+    "date": "2015-01-01",
+    "forecast": 5674.55712890625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:05.682654"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 6,
+    "decision": "ORDER 1450 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:06.176767"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 6,
+    "decision": "ORDER 1450 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:06.180715"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 15,
+    "date": "2015-02-14",
+    "forecast": 5562.85205078125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:06.218342"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 7,
+    "date": "2015-06-01",
+    "forecast": 4513.33203125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:06.246212"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 16,
+    "date": "2015-06-01",
+    "forecast": 4663.6875,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:06.252110"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 16,
+    "date": "2015-11-27",
+    "forecast": 5285.521484375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:06.282980"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 13,
+    "date": "2015-10-31",
+    "forecast": 5426.013671875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:06.309997"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 13,
+    "decision": "ORDER 650 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:06.700410"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 13,
+    "decision": "ORDER 650 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:06.703778"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 11,
+    "date": "2015-07-04",
+    "forecast": 5490.74169921875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:06.748424"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 5,
+    "date": "2015-12-25",
+    "forecast": 5847.18505859375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:06.781091"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 5,
+    "decision": "ORDER 500 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:06.785198"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 7,
+    "date": "2015-03-17",
+    "forecast": 5100.6923828125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:06.814617"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 14,
+    "date": "2015-02-14",
+    "forecast": 5562.85205078125,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:06.820173"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 14,
+    "decision": "ORDER 500 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:06.822980"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 9,
+    "date": "2015-06-01",
+    "forecast": 4663.6875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:06.845288"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 9,
+    "decision": "ORDER 500 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:06.848133"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 9,
+    "date": "2015-09-07",
+    "forecast": 4896.18896484375,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:06.850758"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 18,
+    "date": "2015-06-01",
+    "forecast": 4663.6875,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:06.854461"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 18,
+    "decision": "ORDER 600 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:07.177923"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 18,
+    "decision": "ORDER 600 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:07.181333"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 11,
+    "date": "2015-11-27",
+    "forecast": 5285.521484375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:07.208587"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 5,
+    "date": "2015-10-31",
+    "forecast": 5390.1708984375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:07.234425"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 5,
+    "decision": "ORDER 550 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:07.590346"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 5,
+    "decision": "ORDER 550 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:07.594031"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 5,
+    "date": "2015-12-25",
+    "forecast": 5847.18505859375,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:07.599529"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 5,
+    "decision": "ORDER 450 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:07.606227"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 20,
+    "date": "2015-09-07",
+    "forecast": 4896.18896484375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:07.635361"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 5,
+    "date": "2015-12-25",
+    "forecast": 5847.18505859375,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:07.640775"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 6,
+    "date": "2015-09-07",
+    "forecast": 4581.74951171875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:07.664038"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 6,
+    "decision": "ORDER 450 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:07.667006"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 20,
+    "date": "2015-03-17",
+    "forecast": 5039.04248046875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:07.689647"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 20,
+    "decision": "ORDER 250 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:07.692694"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 6,
+    "date": "2015-12-25",
+    "forecast": 5957.27978515625,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:07.695116"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 6,
+    "decision": "ORDER 900 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:07.909792"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 6,
+    "decision": "ORDER 900 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:07.911596"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 15,
+    "date": "2015-06-01",
+    "forecast": 4663.6875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:07.942023"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 14,
+    "date": "2015-12-25",
+    "forecast": 5953.24365234375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:07.966181"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 15,
+    "date": "2015-09-07",
+    "forecast": 4896.18896484375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:07.992017"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 3,
+    "date": "2015-02-14",
+    "forecast": 5778.62744140625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:08.014072"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 10,
+    "date": "2015-03-17",
+    "forecast": 5039.04248046875,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:08.018775"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 10,
+    "decision": "ORDER 450 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:08.021529"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 3,
+    "date": "2015-09-07",
+    "forecast": 4929.56982421875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:08.046137"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 3,
+    "decision": "ORDER 1350 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:08.305138"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 3,
+    "decision": "ORDER 1350 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:08.309695"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 2,
+    "date": "2015-01-01",
+    "forecast": 5629.02001953125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:08.338068"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 3,
+    "date": "2015-08-15",
+    "forecast": 5895.20654296875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:08.364881"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 3,
+    "date": "2015-06-01",
+    "forecast": 5074.76123046875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:08.388063"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 3,
+    "decision": "ORDER 300 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:08.391141"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 11,
+    "date": "2015-03-17",
+    "forecast": 5039.04248046875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:08.413486"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 19,
+    "date": "2015-10-31",
+    "forecast": 5426.013671875,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:08.418203"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 19,
+    "decision": "ORDER 750 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:08.647411"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 19,
+    "decision": "ORDER 750 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:08.651315"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 16,
+    "date": "2015-09-07",
+    "forecast": 4896.18896484375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:08.688243"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 18,
+    "date": "2015-07-04",
+    "forecast": 5490.74169921875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:08.719026"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 18,
+    "decision": "ORDER 650 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:09.093299"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 18,
+    "decision": "ORDER 650 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:09.099336"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 3,
+    "date": "2015-12-25",
+    "forecast": 5175.6796875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:09.135458"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 10,
+    "date": "2015-11-27",
+    "forecast": 5285.521484375,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:09.142019"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 10,
+    "decision": "ORDER 1500 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:09.559248"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 10,
+    "decision": "ORDER 1500 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:09.560622"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 7,
+    "date": "2015-12-25",
+    "forecast": 5619.1630859375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:09.590356"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 2,
+    "date": "2015-01-01",
+    "forecast": 5629.02001953125,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:09.594327"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 10,
+    "date": "2015-01-01",
+    "forecast": 5396.86572265625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:09.616532"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 4,
+    "date": "2015-09-07",
+    "forecast": 4783.3310546875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:09.639076"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 12,
+    "date": "2015-02-14",
+    "forecast": 5562.85205078125,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:09.642870"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 12,
+    "decision": "ORDER 850 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:09.970620"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 12,
+    "decision": "ORDER 850 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:09.974326"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 3,
+    "date": "2015-10-31",
+    "forecast": 5351.70166015625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:10.009673"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 14,
+    "date": "2015-01-01",
+    "forecast": 5396.86572265625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:10.036157"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 14,
+    "decision": "ORDER 950 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:10.425185"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 14,
+    "decision": "ORDER 950 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:10.429644"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 1,
+    "date": "2015-11-27",
+    "forecast": 5090.55419921875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:10.500398"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 11,
+    "date": "2015-03-17",
+    "forecast": 5039.04248046875,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:10.509869"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 4,
+    "date": "2015-01-01",
+    "forecast": 5059.72314453125,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:10.535952"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 4,
+    "decision": "ORDER 550 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:11.136475"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 4,
+    "decision": "ORDER 550 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:11.140291"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 6,
+    "date": "2015-10-31",
+    "forecast": 5390.1708984375,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:11.173165"
+  },
+  {
+    "step": "approval_response",
+    "store_id": 6,
+    "decision": "ORDER 550 units",
+    "approved": true,
+    "approved_by": "human_manager",
+    "logged_at": "2026-08-15T17:20:11.511504"
+  },
+  {
+    "step": "execute_decision",
+    "store_id": 6,
+    "decision": "ORDER 550 units",
+    "status": "EXECUTED",
+    "logged_at": "2026-08-15T17:20:11.516101"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 18,
+    "date": "2015-07-04",
+    "forecast": 5490.74169921875,
+    "cache_hit": true,
+    "logged_at": "2026-08-15T17:20:11.521597"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 13,
+    "date": "2015-01-01",
+    "forecast": 5396.86572265625,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:11.556351"
+  },
+  {
+    "step": "get_forecast",
+    "store_id": 14,
+    "date": "2015-10-31",
+    "forecast": 5426.013671875,
+    "cache_hit": false,
+    "logged_at": "2026-08-15T17:20:11.582634"
+  }
+]
